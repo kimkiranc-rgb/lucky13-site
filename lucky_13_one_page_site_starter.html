@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>$LUCKY13 — A Degen Comeback Story</title>
+  <meta name="description" content="$LUCKY13 — 13th time’s the charm. A degen comeback story on Solana." />
+  <meta property="og:title" content="$LUCKY13 — A Degen Comeback Story" />
+  <meta property="og:description" content="Got ignored 12 times. Still here. $LUCKY13 — Because everyone deserves one more shot." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og.jpg" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Tailwind via CDN for speed; swap to local build later -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] },
+          colors: {
+            base: '#0b0f1a',
+            accent: '#14f195',
+            sol1: '#9945FF',
+            sol2: '#14F195',
+            sol3: '#00D18C',
+            gold: '#E6C14D',
+          },
+          boxShadow: {
+            glow: '0 0 40px rgba(20,241,149,0.25)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .solana-gradient{background:linear-gradient(135deg,#9945FF 0%,#14F195 50%,#00D18C 100%);}
+    .glass{backdrop-filter: blur(10px); background: rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08)}
+  </style>
+</head>
+<body class="bg-base text-white">
+  <!-- Hero -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20 solana-gradient blur-3xl"></div>
+    <div class="max-w-6xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28">
+      <div class="flex flex-col md:flex-row gap-10 items-center">
+        <div class="md:w-7/12">
+          <span class="inline-block text-xs tracking-widest uppercase text-white/60">A DEGEN COMEBACK STORY</span>
+          <h1 class="mt-3 text-4xl md:text-6xl font-extrabold leading-tight">$LUCKY13</h1>
+          <p class="mt-4 text-white/80 md:text-lg">Ignored 12 times. Still here. <span class="font-semibold">13th time’s the charm.</span> Because everyone deserves one more shot. 🍀</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a id="buyLink" href="#buy" class="px-5 py-3 rounded-xl glass hover:shadow-glow transition font-semibold">Buy on Pump.fun</a>
+            <a id="chartLink" href="#chart" class="px-5 py-3 rounded-xl border border-white/15 hover:border-white/30 transition">Chart</a>
+            <button id="copyCA" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 transition" title="Copy Contract Address">Copy CA</button>
+          </div>
+          <p class="mt-3 text-sm text-white/50">CA: <span id="contract">YOUR_CONTRACT_ADDRESS_HERE</span></p>
+        </div>
+        <!-- Hero art / poster placeholder -->
+        <div class="md:w-5/12 w-full">
+          <div class="rounded-2xl overflow-hidden glass p-2">
+            <img src="/poster.jpg" alt="$LUCKY13 poster" class="rounded-xl w-full object-cover"/>
+          </div>
+          <p class="mt-2 text-xs text-white/50">Replace <code>/poster.jpg</code> with your main meme poster.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live chart (Dexscreener embed placeholder) -->
+  <section id="chart" class="max-w-6xl mx-auto px-6 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Live Chart</h2>
+    <p class="text-white/60 mt-2">Embed your pair from Dexscreener or Birdeye below once live.</p>
+    <div class="mt-4 aspect-video w-full rounded-2xl overflow-hidden glass">
+      <!-- Replace the src with your Dexscreener pair URL after launch -->
+      <iframe id="dexFrame" src="about:blank" class="w-full h-full" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Tokenomics -->
+  <section class="max-w-6xl mx-auto px-6 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Tokenomics</h2>
+    <div class="grid md:grid-cols-3 gap-6 mt-6">
+      <div class="p-6 rounded-2xl glass">
+        <h3 class="font-semibold">Supply</h3>
+        <p class="text-white/70">1,000,000,000 $LUCKY13</p>
+      </div>
+      <div class="p-6 rounded-2xl glass">
+        <h3 class="font-semibold">Liquidity</h3>
+        <p class="text-white/70">100% to pool • renounced/locked (update)</p>
+      </div>
+      <div class="p-6 rounded-2xl glass">
+        <h3 class="font-semibold">Taxes</h3>
+        <p class="text-white/70">0/0 (update if different)</p>
+      </div>
+    </div>
+    <p class="text-xs text-white/40 mt-2">Replace the above with your real parameters once finalized.</p>
+  </section>
+
+  <!-- Lore -->
+  <section class="max-w-6xl mx-auto px-6 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Lore</h2>
+    <div class="mt-4 grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl glass"><h3 class="font-semibold">Act I — The Fall</h3><p class="text-white/70 mt-2">Lost coins. Lost her. Didn’t lose the dream.</p></div>
+      <div class="p-6 rounded-2xl glass"><h3 class="font-semibold">Act II — The Grind</h3><p class="text-white/70 mt-2">12 launches, 0 traction; learned, built, returned.</p></div>
+      <div class="p-6 rounded-2xl glass"><h3 class="font-semibold">Act III — The Rise</h3><p class="text-white/70 mt-2">13th time’s the charm. A degen comeback story.</p></div>
+    </div>
+  </section>
+
+  <!-- Gallery / Memes -->
+  <section class="max-w-6xl mx-auto px-6 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">Meme Gallery</h2>
+    <p class="text-white/60 mt-2">Drop your freshest memes below. Keep "$LUCKY13" visible.</p>
+    <div class="mt-6 grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+      <img src="/meme1.jpg" alt="meme 1" class="rounded-xl glass"/>
+      <img src="/meme2.jpg" alt="meme 2" class="rounded-xl glass"/>
+      <img src="/meme3.jpg" alt="meme 3" class="rounded-xl glass"/>
+    </div>
+  </section>
+
+  <!-- FAQ / Safety -->
+  <section class="max-w-6xl mx-auto px-6 py-14">
+    <h2 class="text-2xl md:text-3xl font-bold">FAQ</h2>
+    <div class="mt-4 space-y-4">
+      <details class="rounded-2xl glass p-5">
+        <summary class="font-semibold">Is this financial advice?</summary>
+        <p class="text-white/70 mt-2">No. Memes only. Do your own research. Crypto is high risk.</p>
+      </details>
+      <details class="rounded-2xl glass p-5">
+        <summary class="font-semibold">What chain?</summary>
+        <p class="text-white/70 mt-2">Solana.</p>
+      </details>
+      <details class="rounded-2xl glass p-5">
+        <summary class="font-semibold">Where to buy?</summary>
+        <p class="text-white/70 mt-2">We’ll link Pump.fun and the live DEX once launched.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row gap-4 items-center justify-between">
+      <p class="text-white/50 text-sm">© <span id="year"></span> $LUCKY13 • A Degen Comeback Story</p>
+      <div class="flex gap-3 text-sm text-white/70">
+        <a id="xLink" href="#" class="hover:text-white">X / Twitter</a>
+        <span>·</span>
+        <a id="tgLink" href="#" class="hover:text-white">Telegram</a>
+        <span>·</span>
+        <a id="pumpLink" href="#" class="hover:text-white">Pump.fun</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Replace these once you have them
+    const CONTRACT = 'YOUR_CONTRACT_ADDRESS_HERE';
+    const PUMP_URL = 'https://pump.fun/'; // your token page
+    const DEXSCREENER_URL = ''; // your pair URL
+    const X_URL = 'https://x.com/';
+    const TG_URL = 'https://t.me/';
+
+    document.getElementById('contract').textContent = CONTRACT;
+    document.getElementById('buyLink').href = PUMP_URL;
+    document.getElementById('pumpLink').href = PUMP_URL;
+    document.getElementById('xLink').href = X_URL;
+    document.getElementById('tgLink').href = TG_URL;
+
+    document.getElementById('dexFrame').src = DEXSCREENER_URL || 'about:blank';
+
+    document.getElementById('copyCA').addEventListener('click', () => {
+      navigator.clipboard.writeText(CONTRACT);
+      const btn = document.getElementById('copyCA');
+      btn.textContent = 'Copied!';
+      setTimeout(() => (btn.textContent = 'Copy CA'), 1600);
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
